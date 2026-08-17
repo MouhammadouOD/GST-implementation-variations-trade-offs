@@ -1,0 +1,10 @@
+{
+  "name": "gst-implementation-variations-trade-offs",
+  "version": "1.0.0",
+  "description": "GoMyCode checkpoint - Data Structures: Implementation Variations and Trade-offs",
+  "main": "tests.js",
+  "scripts": {
+    "test": "node tests.js"
+  },
+  "license": "MIT"
+}
